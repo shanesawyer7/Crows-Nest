@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+<head>
+  <meta charset="utf-8">
+  <title>Crows Nest Barbers, Malahide</title>
+  <meta name="claude:search" content="Homepage design for Crows Nest Barbers in Malahide. Visitors check prices, meet the barbers, watch haircut clips and book a chair. Black and orange with sharp shard shapes. A barbershop website draft with placeholder photos, real prices, address and opening hours.">
+  <meta name="description" content="Barbers in Malahide, Co. Dublin. Skin fades, scissor cuts, beard trims and kids’ cuts from 8 up. See prices and opening hours, and book a chair online.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700&family=Big+Shoulders+Display:wght@700;800;900&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <!-- SHOP DETAILS FOR GOOGLE: visitors don't see this. If the address,
+       hours or prices change on the page, change them here too. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HairSalon",
+    "name": "Crows Nest Barbers",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Unit 1, Londis Plus, Yellow Walls",
+      "addressLocality": "Malahide",
+      "addressRegion": "Co. Dublin",
+      "postalCode": "K36 NN90",
+      "addressCountry": "IE"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 53.45135, "longitude": -6.17043 },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Wednesday", "Friday"],
+        "opens": "10:00",
+        "closes": "19:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Tuesday", "Thursday"],
+        "opens": "09:00",
+        "closes": "19:00"
+      },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "17:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "00:00", "closes": "00:00" }
+    ],
+    "priceRange": "€15 to €40",
+    "sameAs": ["https://www.instagram.com/crowsnestbarbers/"]
+  }
+  </script>
+</head>
+<body id="top">
+
+  <!-- TOP BAR -->
+  <header class="bar">
+    <a class="logo" href="#top"><span class="badge">CN</span> Crows Nest</a>
+    <nav>
+      <a href="#prices">Prices</a>
+      <a href="#barbers">Barbers</a>
+      <a href="#shop">The shop</a>
+      <a href="#visit">Find us</a>
+    </nav>
+    <a class="button" href="#book" data-book>Book a chair</a>
+  </header>
+
+  <main>
+    <!-- HERO: the first thing people see -->
+    <section class="hero">
+      <div>
+        <h1>Crows<br>Nest <span>Malahide</span></h1>
+        <a class="button" href="#book" data-book>Book a chair</a>
+        <a class="button line" href="#prices">See prices</a>
+        <!-- script.js fills this in from the opening hours table -->
+        <p class="open" id="open-now" hidden></p>
+      </div>
+      <div class="picture">
+        <img src="images/shop.jpg" width="2000" height="1103" alt="Inside the shop: a tan leather couch and the orange and black CN Barbers wall">
+        <!-- The shards are empty boxes. style.css cuts them into triangles. -->
+        <i class="shard one"></i>
+        <i class="shard two"></i>
+        <i class="shard three"></i>
+      </div>
+    </section>
+
+    <!-- PRICES -->
+    <section class="prices slats" id="prices">
+      <h2>Prices</h2>
+      <p>Every service can be booked online. Times are how long the chair is yours.</p>
+      <ul>
+        <li>
+          <h3>Haircut or skin fade <b>€30</b></h3>
+          <p>Clipper cut, scissor cut or a fade from the skin, tailored and styled to suit your look.</p>
+          <small>30 min</small>
+        </li>
+        <li>
+          <h3>Haircut and beard trim <b>€40</b></h3>
+          <p>A full haircut plus a beard shaped and tidied with clippers and trimmers.</p>
+          <small>45 min</small>
+        </li>
+        <li>
+          <h3>Long haircut <b>€40</b></h3>
+          <p>For hair around shoulder length or longer that needs extra time and a full reshape.</p>
+          <small>45 min</small>
+        </li>
+        <li>
+          <h3>Buzzcut <b>€22</b></h3>
+          <p>Clippers only. One grade all over for a clean, simple finish.</p>
+          <small>30 min</small>
+        </li>
+        <li>
+          <h3>Beard trim <b>€15</b></h3>
+          <p>Shaped and tidied with clippers and trimmers, with a line-up and finish.</p>
+          <small>15 min</small>
+        </li>
+        <li>
+          <h3>Students and kids <b>€27</b></h3>
+          <p>Cut and styled to suit their look. For students with a student card, and kids aged 8 to 14. No cuts for under 8s.</p>
+          <small>30 min</small>
+        </li>
+        <li class="deal">
+          <h3>Wednesday deal <b>€25</b></h3>
+          <p>A haircut for students and anyone 65 or over.</p>
+          <small>Your barber will adjust the price on the day.</small>
+        </li>
+      </ul>
+    </section>
+
+    <!-- BARBERS -->
+    <section class="barbers" id="barbers">
+      <h2>The barbers</h2>
+      <p>Got a favourite? Choose them when you book.</p>
+      <ul class="team">
+        <li>
+          <div class="photo"><img src="images/barber-conor.jpg" width="1200" height="1393" loading="lazy" alt="Conor, barber at Crows Nest"><b>Conor</b></div>
+          <p>Conor established Crows Nest and is its owner and director. He loves precision scissor work, finished clean with a fade or a taper. He started out in ladies’ hairdressing, with a four year apprenticeship at Peter Mark, then switched to men’s grooming at Style Club. A move to Toronto added to what’s now more than 15 years’ experience.</p>
+        </li>
+        <li>
+          <div class="photo"><img src="images/barber-shane.jpg" width="1200" height="1393" loading="lazy" alt="Shane, barber at Crows Nest"><b>Shane</b></div>
+          <p>Growing it out? Shane brings precision to longer styles, and loves a textured, beachy cut with a clean taper to finish. He did a four year apprenticeship in ladies’ hairdressing at Peter Mark, side by side with Conor, and spent several years as a hairstylist and colourist before moving into barbering at Style Club. Then came Vancouver, and it adds up to over 15 years in the trade.</p>
+        </li>
+      </ul>
+      <a class="button" href="#book" data-book>Pick your barber</a>
+    </section>
+
+    <!-- THE SHOP -->
+    <section class="shop slats" id="shop">
+      <div class="split">
+        <img src="images/stations.jpg" width="2000" height="1498" loading="lazy" alt="Three barber chairs in front of mirrors set in a green plant wall">
+        <img src="images/sofa.jpg" width="2000" height="1899" loading="lazy" alt="Brown leather Chesterfield sofa between two lamps, against a slatted wood wall">
+      </div>
+      <div>
+        <h2>Take a seat</h2>
+        <p>A leather Chesterfield, a living green wall and slatted wood all round. Turn up early and get comfortable. Half the regulars stay for the chat.</p>
+      </div>
+    </section>
+
+    <!-- BEST BITS: one short reel for each barber -->
+    <section class="best" id="best">
+      <div>
+        <h2>Best <br>bits</h2>
+        <p>A few seconds in each chair.</p>
+        <a class="button" href="#book" data-book>Book a chair</a>
+      </div>
+      <div class="reels">
+        <button class="clip" type="button" aria-label="Play or pause the best bits">
+          <video src="clips/best-bits-conor.mp4" poster="images/best-bits-conor.jpg" muted playsinline preload="none"></video>
+        </button>
+        <button class="clip" type="button" aria-label="Play or pause the best bits">
+          <video src="clips/best-bits.mp4" poster="images/best-bits.jpg" muted playsinline preload="none"></video>
+        </button>
+        <b>Conor</b>
+        <b>Shane</b>
+        <!-- The curtain: sweeps across both videos when they end -->
+        <div class="curtain" aria-hidden="true"><p>Crows<br>Nest <span>Malahide</span></p></div>
+      </div>
+    </section>
+
+    <!-- CUTS: script.js fills the row with clips -->
+    <section class="cuts" id="cuts">
+      <div class="head">
+        <h2>Fresh off the chair</h2>
+        <div>
+          <button id="prev" type="button" aria-label="Previous clips">&larr;</button>
+          <button id="next" type="button" aria-label="More clips">&rarr;</button>
+        </div>
+      </div>
+      <div class="row" id="clip-row" tabindex="0" role="region" aria-label="Haircut clips"></div>
+      <p>Tap a clip to pause it. More on <a href="https://www.instagram.com/crowsnestbarbers/">Instagram</a>.</p>
+    </section>
+
+    <!-- FIND US AND BOOK -->
+    <section class="visit" id="visit">
+      <div>
+        <h2>Find us</h2>
+        <address>Unit 1, Londis Plus, Yellow Walls<br>Malahide, Co. Dublin, K36 NN90<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Crows+Nest+Barbers+K36+NN90">Open in Google Maps</a></address>
+        <table>
+          <tr><th scope="row">Monday</th><td>10:00 to 19:00</td></tr>
+          <tr><th scope="row">Tuesday</th><td>9:00 to 19:00</td></tr>
+          <tr><th scope="row">Wednesday</th><td>10:00 to 19:00</td></tr>
+          <tr><th scope="row">Thursday</th><td>9:00 to 19:00</td></tr>
+          <tr><th scope="row">Friday</th><td>10:00 to 19:00</td></tr>
+          <tr><th scope="row">Saturday</th><td>9:00 to 17:00</td></tr>
+          <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+        </table>
+      </div>
+      <div>
+        <img src="images/shopfront.jpg" width="1800" height="1320" loading="lazy" alt="The black shopfront with its orange and white Crows Nest sign">
+        <div class="book" id="book">
+          <h3>Book your chair</h3>
+          <p>Choose a service, a barber and a time.</p>
+          <a class="button dark" href="#book" data-book>Book on Square</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="logo" href="#top"><span class="badge">CN</span> Crows Nest</a>
+    <a href="https://www.instagram.com/crowsnestbarbers/">Instagram</a>
+    <a href="#book" data-book>Book online</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
